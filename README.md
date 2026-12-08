@@ -14,11 +14,11 @@ x install co-op-translator
 
 ## Code insight
 
-Total: **34,812** lines of code across **225** files in the top 5 languages.
+Total: **35,401** lines of code across **227** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 32,617 | 1,102 | 5,897 | 213 |
+| Python | 33,206 | 1,113 | 5,968 | 215 |
 | Yaml | 940 | 21 | 29 | 7 |
 | Css | 763 | 0 | 134 | 1 |
 | JavaScript | 248 | 2 | 23 | 3 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.24.2` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Latest**: `v0.24.3` (2026-12-06)
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 678 · **Forks**: 112 · **Open issues**: 105 · **Contributors**: 28
+- **Stars**: 677 · **Forks**: 112 · **Open issues**: 105 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 455 · **Open PRs**: 5 · **Closed issues**: 86 · **Open issues**: 19 · **Commits**: 519
+- **Releases**: 78 · **Merged PRs**: 457 · **Open PRs**: 5 · **Closed issues**: 86 · **Open issues**: 19 · **Commits**: 521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 11 | 1 | 1 | 2 | 0 |
-| last60d | 2026-10-07 | 7 | 23 | 5 | 3 | 3 | 0 |
-| 90d | 2026-09-07 | 9 | 53 | 5 | 5 | 5 | 0 |
-| last180d | 2026-06-09 | 14 | 133 | 5 | 7 | 8 | 0 |
-| 360d | 2025-12-11 | 40 | 230 | 5 | 20 | 10 | 0 |
-| last720d | 2024-12-16 | 73 | 417 | 5 | 67 | 16 | 437 |
+| 30d | 2026-11-08 | 4 | 9 | 1 | 1 | 2 | 9 |
+| last60d | 2026-10-09 | 8 | 24 | 5 | 3 | 3 | 25 |
+| 90d | 2026-09-09 | 10 | 53 | 5 | 5 | 5 | 58 |
+| last180d | 2026-06-11 | 15 | 135 | 5 | 7 | 8 | 138 |
+| 360d | 2025-12-13 | 40 | 229 | 5 | 20 | 10 | 237 |
+| last720d | 2024-12-18 | 74 | 419 | 5 | 67 | 16 | 439 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:24:10Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:13:54Z._
