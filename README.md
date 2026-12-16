@@ -14,11 +14,11 @@ x install co-op-translator
 
 ## Code insight
 
-Total: **36,381** lines of code across **232** files in the top 5 languages.
+Total: **36,580** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 34,173 | 1,119 | 6,127 | 220 |
+| Python | 34,372 | 1,119 | 6,146 | 220 |
 | Yaml | 940 | 21 | 29 | 7 |
 | Css | 763 | 0 | 134 | 1 |
 | JavaScript | 248 | 2 | 23 | 3 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 2/23 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (-1/10) — no releases found
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-12-12)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 682 · **Forks**: 114 · **Open issues**: 106 · **Contributors**: 28
+- **Stars**: 683 · **Forks**: 114 · **Open issues**: 106 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 463 · **Open PRs**: 4 · **Closed issues**: 86 · **Open issues**: 20 · **Commits**: 527
+- **Releases**: 79 · **Merged PRs**: 464 · **Open PRs**: 4 · **Closed issues**: 86 · **Open issues**: 20 · **Commits**: 528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 13 | 0 | 0 | 3 | 15 |
-| last60d | 2026-10-16 | 8 | 28 | 2 | 2 | 3 | 29 |
-| 90d | 2026-09-16 | 11 | 48 | 4 | 4 | 6 | 48 |
-| last180d | 2026-06-18 | 16 | 135 | 4 | 7 | 9 | 138 |
-| 360d | 2025-12-20 | 39 | 231 | 4 | 19 | 11 | 238 |
-| last720d | 2024-12-25 | 74 | 419 | 4 | 67 | 17 | 439 |
+| 30d | 2026-11-16 | 4 | 14 | 0 | 0 | 3 | 16 |
+| last60d | 2026-10-17 | 8 | 29 | 2 | 2 | 3 | 30 |
+| 90d | 2026-09-17 | 11 | 48 | 4 | 4 | 6 | 49 |
+| last180d | 2026-06-19 | 16 | 136 | 4 | 7 | 9 | 139 |
+| 360d | 2025-12-21 | 39 | 231 | 4 | 19 | 11 | 239 |
+| last720d | 2024-12-26 | 74 | 420 | 4 | 67 | 17 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:45:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:14:36Z._
