@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 14 | 0 | 0 | 3 | 16 |
-| last60d | 2026-10-18 | 8 | 29 | 2 | 2 | 3 | 30 |
-| 90d | 2026-09-18 | 11 | 48 | 4 | 4 | 6 | 49 |
-| last180d | 2026-06-20 | 16 | 136 | 4 | 7 | 9 | 139 |
-| 360d | 2025-12-22 | 38 | 231 | 4 | 19 | 11 | 239 |
-| last720d | 2024-12-27 | 74 | 420 | 4 | 67 | 17 | 440 |
+| 30d | 2026-11-18 | 4 | 14 | 0 | 0 | 3 | 16 |
+| last60d | 2026-10-19 | 8 | 27 | 2 | 2 | 3 | 30 |
+| 90d | 2026-09-19 | 11 | 46 | 4 | 4 | 6 | 49 |
+| last180d | 2026-06-21 | 16 | 136 | 4 | 7 | 9 | 139 |
+| 360d | 2025-12-23 | 38 | 231 | 4 | 19 | 11 | 239 |
+| last720d | 2024-12-28 | 74 | 420 | 4 | 67 | 17 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T20:31:47Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:05:27Z._
