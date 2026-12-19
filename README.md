@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 683 · **Forks**: 114 · **Open issues**: 106 · **Contributors**: 28
+- **Stars**: 683 · **Forks**: 114 · **Open issues**: 107 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 464 · **Open PRs**: 4 · **Closed issues**: 86 · **Open issues**: 20 · **Commits**: 528
+- **Releases**: 79 · **Merged PRs**: 464 · **Open PRs**: 4 · **Closed issues**: 86 · **Open issues**: 21 · **Commits**: 528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 14 | 0 | 0 | 3 | 16 |
-| last60d | 2026-10-19 | 8 | 27 | 2 | 2 | 3 | 30 |
-| 90d | 2026-09-19 | 11 | 46 | 4 | 4 | 6 | 49 |
-| last180d | 2026-06-21 | 16 | 136 | 4 | 7 | 9 | 139 |
-| 360d | 2025-12-23 | 38 | 231 | 4 | 19 | 11 | 239 |
-| last720d | 2024-12-28 | 74 | 420 | 4 | 67 | 17 | 440 |
+| 30d | 2026-11-19 | 4 | 14 | 0 | 0 | 4 | 16 |
+| last60d | 2026-10-20 | 8 | 27 | 1 | 2 | 4 | 30 |
+| 90d | 2026-09-20 | 10 | 46 | 4 | 4 | 7 | 49 |
+| last180d | 2026-06-22 | 16 | 136 | 4 | 7 | 10 | 139 |
+| 360d | 2025-12-24 | 38 | 230 | 4 | 19 | 12 | 239 |
+| last720d | 2024-12-29 | 74 | 420 | 4 | 67 | 18 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:05:27Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:34Z._
