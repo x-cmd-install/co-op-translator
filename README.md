@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 2/23 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
+- **Signed-Releases** (-1/10) — no releases found
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 683 · **Forks**: 114 · **Open issues**: 107 · **Contributors**: 28
+- **Stars**: 683 · **Forks**: 115 · **Open issues**: 107 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 11 | 0 | 0 | 4 | 11 |
-| last60d | 2026-10-21 | 8 | 26 | 1 | 2 | 4 | 24 |
-| 90d | 2026-09-21 | 10 | 46 | 4 | 4 | 7 | 49 |
-| last180d | 2026-06-23 | 16 | 128 | 4 | 7 | 10 | 118 |
-| 360d | 2025-12-25 | 38 | 230 | 4 | 19 | 12 | 229 |
-| last720d | 2024-12-30 | 74 | 420 | 4 | 67 | 18 | 440 |
+| 30d | 2026-11-21 | 3 | 11 | 0 | 0 | 4 | 11 |
+| last60d | 2026-10-22 | 7 | 23 | 1 | 2 | 4 | 24 |
+| 90d | 2026-09-22 | 10 | 46 | 4 | 4 | 7 | 49 |
+| last180d | 2026-06-24 | 16 | 123 | 4 | 7 | 10 | 118 |
+| 360d | 2025-12-26 | 38 | 225 | 4 | 19 | 12 | 229 |
+| last720d | 2024-12-31 | 74 | 420 | 4 | 67 | 18 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:42Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:25:17Z._
