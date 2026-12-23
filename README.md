@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 684 · **Forks**: 115 · **Open issues**: 107 · **Contributors**: 28
+- **Stars**: 685 · **Forks**: 115 · **Open issues**: 107 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 11 | 0 | 0 | 3 | 11 |
-| last60d | 2026-10-23 | 6 | 23 | 1 | 2 | 4 | 24 |
-| 90d | 2026-09-23 | 10 | 46 | 4 | 4 | 7 | 49 |
-| last180d | 2026-06-25 | 14 | 123 | 4 | 7 | 10 | 118 |
-| 360d | 2025-12-27 | 36 | 221 | 4 | 19 | 12 | 229 |
-| last720d | 2025-01-01 | 74 | 420 | 4 | 67 | 18 | 440 |
+| 30d | 2026-11-23 | 3 | 11 | 0 | 0 | 3 | 11 |
+| last60d | 2026-10-24 | 6 | 23 | 1 | 2 | 4 | 24 |
+| 90d | 2026-09-24 | 10 | 46 | 4 | 4 | 7 | 49 |
+| last180d | 2026-06-26 | 14 | 123 | 4 | 7 | 10 | 118 |
+| 360d | 2025-12-28 | 34 | 221 | 4 | 19 | 12 | 229 |
+| last720d | 2025-01-02 | 74 | 420 | 4 | 67 | 18 | 440 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:36:04Z._
