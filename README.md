@@ -14,11 +14,11 @@ x install co-op-translator
 
 ## Code insight
 
-Total: **36,580** lines of code across **232** files in the top 5 languages.
+Total: **36,628** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 34,372 | 1,119 | 6,146 | 220 |
+| Python | 34,420 | 1,122 | 6,155 | 220 |
 | Yaml | 940 | 21 | 29 | 7 |
 | Css | 763 | 0 | 134 | 1 |
 | JavaScript | 248 | 2 | 23 | 3 |
@@ -26,7 +26,7 @@ Total: **36,580** lines of code across **232** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.2 / 10**
+Overall score: **8.1 / 10**
 
 Lowest-scoring checks:
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-12-12)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 464 · **Open PRs**: 4 · **Closed issues**: 86 · **Open issues**: 21 · **Commits**: 528
+- **Releases**: 79 · **Merged PRs**: 466 · **Open PRs**: 5 · **Closed issues**: 86 · **Open issues**: 21 · **Commits**: 530
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 11 | 0 | 0 | 3 | 11 |
-| last60d | 2026-10-27 | 6 | 23 | 1 | 2 | 4 | 24 |
-| 90d | 2026-09-27 | 10 | 46 | 4 | 4 | 7 | 49 |
-| last180d | 2026-06-29 | 13 | 101 | 4 | 7 | 10 | 118 |
-| 360d | 2025-12-31 | 34 | 221 | 4 | 19 | 12 | 229 |
-| last720d | 2025-01-05 | 74 | 420 | 4 | 67 | 18 | 440 |
+| 30d | 2026-11-27 | 3 | 13 | 1 | 0 | 3 | 13 |
+| last60d | 2026-10-28 | 6 | 25 | 2 | 2 | 4 | 22 |
+| 90d | 2026-09-28 | 10 | 48 | 5 | 4 | 7 | 36 |
+| last180d | 2026-06-30 | 13 | 100 | 5 | 7 | 10 | 102 |
+| 360d | 2026-01-01 | 34 | 223 | 5 | 19 | 12 | 225 |
+| last720d | 2025-01-06 | 74 | 422 | 5 | 67 | 18 | 442 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for co-op-translator lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:53:27Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:22Z._
