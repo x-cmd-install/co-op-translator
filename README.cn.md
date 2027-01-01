@@ -14,11 +14,11 @@ x install co-op-translator
 
 ## 代码洞察
 
-合计: **37,023** 行代码（覆盖前 5 种语言、共 **235** 个文件）。
+合计: **37,074** 行代码（覆盖前 5 种语言、共 **235** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 34,815 | 1,129 | 6,186 | 223 |
+| Python | 34,866 | 1,132 | 6,193 | 223 |
 | Yaml | 940 | 21 | 29 | 7 |
 | Css | 763 | 0 | 134 | 1 |
 | JavaScript | 248 | 2 | 23 | 3 |
@@ -30,9 +30,9 @@ x install co-op-translator
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/24 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 2/26 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
+- **Signed-Releases** (-1/10) — no releases found
 
 ## 源代码
 
@@ -42,8 +42,8 @@ x install co-op-translator
 
 ## 发布
 
-- **最新版本**: `v0.26.0` (2026-12-29)
-- **最近提交**: 2026-12-29
+- **最新版本**: `v0.26.2` (2026-12-31)
+- **最近提交**: 2026-12-31
 
 ## 流行度
 
@@ -51,18 +51,18 @@ x install co-op-translator
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 467 · **开放 PR**: 7 · **已关闭 issue**: 86 · **开放 issue**: 22 · **提交数**: 531
+- **发布数**: 82 · **已合并 PR**: 469 · **开放 PR**: 7 · **已关闭 issue**: 86 · **开放 issue**: 22 · **提交数**: 533
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 14 | 3 | 0 | 3 | 14 |
-| last60d | 2026-11-01 | 7 | 23 | 4 | 2 | 5 | 23 |
-| 90d | 2026-10-02 | 11 | 41 | 7 | 3 | 7 | 37 |
-| last180d | 2026-07-04 | 14 | 100 | 7 | 6 | 10 | 103 |
-| 360d | 2026-01-05 | 34 | 220 | 7 | 19 | 13 | 226 |
-| last720d | 2025-01-10 | 75 | 422 | 7 | 67 | 19 | 443 |
+| 30d | 2026-12-02 | 6 | 16 | 3 | 0 | 3 | 16 |
+| last60d | 2026-11-02 | 9 | 25 | 3 | 2 | 5 | 25 |
+| 90d | 2026-10-03 | 12 | 37 | 7 | 3 | 7 | 39 |
+| last180d | 2026-07-05 | 16 | 102 | 7 | 6 | 10 | 105 |
+| 360d | 2026-01-06 | 36 | 221 | 7 | 19 | 13 | 228 |
+| last720d | 2025-01-11 | 77 | 424 | 7 | 67 | 19 | 445 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ co-op-translator 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:26:44Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:01:12Z._
