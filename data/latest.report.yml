@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.26.2"
   latestRelease: "v0.26.2"
   latestPrerelease: "v0.10.0rc3"
-  collectedAt: 2027-01-01T08:00:47Z
+  collectedAt: 2027-01-02T07:29:29Z
 timeline:
   created: 2024-09-19
   lastCommit: 2026-12-31
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-31
   lastPrerelease: 2025-08-25
 popularity:
-  star: 685
+  star: 686
   watcher: 8
   fork: 116
   release: 82
@@ -30,7 +30,7 @@ language:
 totalBytes: 1507621
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
     mergedPR: 16
     openPR: 3
@@ -38,7 +38,7 @@ recent:
     openIssue: 3
     commit: 16
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 9
     mergedPR: 25
     openPR: 3
@@ -46,7 +46,7 @@ recent:
     openIssue: 5
     commit: 25
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 12
     mergedPR: 37
     openPR: 7
@@ -54,23 +54,23 @@ recent:
     openIssue: 7
     commit: 39
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 16
-    mergedPR: 102
+    mergedPR: 95
     openPR: 7
     closedIssue: 6
     openIssue: 10
     commit: 105
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 36
-    mergedPR: 221
+    mergedPR: 218
     openPR: 7
     closedIssue: 19
     openIssue: 13
     commit: 228
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 77
     mergedPR: 424
     openPR: 7
@@ -86,7 +86,7 @@ total:
   commit: 533
 ---
 path: /home/runner/.x-repo/github.com/Azure/co-op-translator
-collectedAt: 2027-01-01T08:01:02Z
+collectedAt: 2027-01-02T07:29:42Z
 loc:
   Python:
     code: 34866
